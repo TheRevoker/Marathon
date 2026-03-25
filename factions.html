@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MARATHON ARCHIVE // FACTIONS</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--green:#c2fe0b;--black:#000;--bg:#050505;--bg2:#0a0a0a;--border:rgba(194,254,11,.15);--white:#fff;--grey:#888;--dim:#444}
+html,body{background:var(--black);color:var(--white);font-family:'Barlow Condensed',sans-serif;min-height:100vh;overflow-x:hidden}
+body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 3px,rgba(0,0,0,.12) 3px,rgba(0,0,0,.12) 4px);pointer-events:none;z-index:9999}
+nav{position:sticky;top:0;z-index:500;background:rgba(0,0,0,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 40px;display:flex;align-items:center;height:52px;overflow-x:auto}
+.nav-logo{font-family:'Share Tech Mono',monospace;font-size:13px;font-weight:700;color:var(--green);letter-spacing:.25em;text-decoration:none;margin-right:40px;white-space:nowrap}
+.nav-links{display:flex;list-style:none;height:100%;min-width:max-content}.nav-links a{display:flex;align-items:center;height:100%;padding:0 18px;font-family:'Share Tech Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);text-decoration:none;border-bottom:2px solid transparent}.nav-links a:hover,.nav-links a.active{color:var(--green);border-bottom-color:var(--green)}
+.page-header{padding:72px 48px 56px;border-bottom:1px solid var(--border)}
+.eyebrow{font-family:'Share Tech Mono',monospace;font-size:10px;letter-spacing:.35em;color:var(--green);text-transform:uppercase;margin-bottom:14px}
+.page-title{font-size:clamp(48px,7vw,96px);font-weight:900;line-height:.88;letter-spacing:-.03em;text-transform:uppercase}
+.page-title em{font-style:normal;color:var(--green)}
+.page-lead{margin-top:20px;font-size:14px;font-weight:300;line-height:1.7;color:var(--grey);max-width:820px;letter-spacing:.05em}
+.content{max-width:1400px;margin:0 auto;padding:52px 48px}
+.section-label{font-family:'Share Tech Mono',monospace;font-size:9px;letter-spacing:.4em;color:var(--green);text-transform:uppercase;padding-bottom:12px;border-bottom:1px solid var(--border);margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1px;background:var(--border)}
+.card{background:var(--bg);padding:20px;display:flex;gap:16px;min-height:180px}.card:hover{background:var(--bg2)}
+.logo{width:68px;height:68px;display:flex;align-items:center;justify-content:center;border:1px solid var(--border);font-family:'Share Tech Mono',monospace;font-size:12px;letter-spacing:.2em;color:var(--green);background:rgba(255,255,255,.02)}
+.tag{font-family:'Share Tech Mono',monospace;font-size:8px;color:var(--green);letter-spacing:.24em;text-transform:uppercase;margin-bottom:6px}
+.name{font-size:28px;font-weight:900;letter-spacing:-.02em;text-transform:uppercase;line-height:1;margin-bottom:8px}
+.desc{font-size:12px;line-height:1.6;color:var(--grey)}
+footer{padding:28px 48px;border-top:1px solid var(--border);margin-top:60px}.footer-mono{font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--dim);letter-spacing:.2em;text-transform:uppercase}.footer-mono span{color:var(--green)}
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">// MARATHON</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="world.html">World</a></li>
+    <li><a href="factions.html" class="active">Factions</a></li>
+    <li><a href="runners.html">Runners</a></li>
+    <li><a href="characters.html">Characters</a></li>
+    <li><a href="timeline.html">Timeline</a></li>
+    <li><a href="items.html">Items</a></li>
+  </ul>
+</nav>
+<div class="page-header">
+  <div class="eyebrow">// CLASSIFICATION: LIVE // CONTRACT NETWORKS</div>
+  <div class="page-title">FACTION<br><em>DATABASE</em></div>
+  <div class="page-lead">Current live-service factions available in Marathon as of March 25, 2026: Arachne, CyberAcme, MIDA, NuCaloric, Sekiguchi, and Traxus. Each faction offers contracts, progression tracks, and exclusive reward pools.</div>
+</div>
+<main class="content">
+  <div class="section-label">Contracting Factions (6)</div>
+  <div class="grid">
+    <article class="card"><div class="logo">AR</div><div><div class="tag">Intel & Security</div><div class="name">Arachne</div><div class="desc">Arachne focuses on cybersecurity and intelligence extraction contracts. Their task lines emphasize data theft, network interception, and stealth execution.</div></div></article>
+    <article class="card"><div class="logo">CA</div><div><div class="tag">Cybernetics</div><div class="name">CyberAcme</div><div class="desc">CyberAcme contracts revolve around prototype recovery and black-site field testing. Rewards tend toward high-tech components and combat-ready hardware.</div></div></article>
+    <article class="card"><div class="logo">MD</div><div><div class="tag">Finance Bloc</div><div class="name">MIDA</div><div class="desc">MIDA sponsors high-value supply and market-denial operations. Their objectives often involve asset transfer, sabotage, and precision logistics raids.</div></div></article>
+    <article class="card"><div class="logo">NC</div><div><div class="tag">Energy Sector</div><div class="name">NuCaloric</div><div class="desc">NuCaloric posts energy-grid and refinery contracts around Tau Ceti IV. Their progression path rewards durable utility gear and resource-focused payout chains.</div></div></article>
+    <article class="card"><div class="logo">SK</div><div><div class="tag">Manufacturing</div><div class="name">Sekiguchi</div><div class="desc">Sekiguchi offers engineering-heavy operations tied to fabrication lines and prototype systems. Contracts favor aggressive contesting and high-risk extraction runs.</div></div></article>
+    <article class="card"><div class="logo">TX</div><div><div class="tag">Logistics</div><div class="name">Traxus</div><div class="desc">Traxus specializes in transport and route control contracts. Their missions center on cargo interception, route disruption, and rapid objective cycling.</div></div></article>
+  </div>
+</main>
+<footer><div class="footer-mono">MARATHON ARCHIVE // LAST SYNC <span>2026.03.25</span></div></footer>
+</body>
+</html>
